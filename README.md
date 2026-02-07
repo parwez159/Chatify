@@ -1,10 +1,9 @@
 # Personal Information
 
-**Name: Md Toushif Alam**
+**Name: Md Parwez Alam**
 
 **University: IIT Dhanbad**
 
-**Department: Electronics and Communication Engineering**
 
 
 # System Design Document
@@ -140,11 +139,6 @@ This system leverages modern web technologies like **ReactJS**, **Node.js**, and
 
  Clone the project
 
-```bash
-git clone https://github.com/ToushifAlam/Chatify
-```
-
-Go to the project directory
 
 ```bash
 cd Chatify
@@ -230,6 +224,6 @@ Start the Client
 
 
 ## Made By
-[@Toushif](https://github.com/ToushifAlam)
+[@Parwez](https://github.com/parwez159)
 
 
