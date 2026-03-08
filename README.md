@@ -2,7 +2,7 @@
 
 **Name: Md Parwez Alam**
 
-**University: IIT Dhanbad**
+**University : IIT Dhanbad**
 
 
 
